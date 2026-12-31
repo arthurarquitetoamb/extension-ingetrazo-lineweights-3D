@@ -4,7 +4,7 @@ A single-file IngeTrazo plugin that extracts edges from selected objects, groups
 
 Because every extracted line is built from real 3D faces (box beams, hexagonal tubes, or octagonal tubes) with outward normals, `color` attributes, and `back=True`, lineweights, colors, and CAD linetypes remain visible at their true thickness in external 3D viewers (GLB, OBJ, STL).
 
-<img width="1600" height="899" alt="descriptive_geometry_3d" src="https://github.com/user-attachments/assets/b457556c-1d17-4d27-b082-dcc0fa90443a" />
+<img width="1600" height="899" alt="descriptive_geometry_3d" src="https://github.com/user-attachments/assets/5569aa2c-216a-4609-a989-d7386846932b" />
 
 
 ## Features
